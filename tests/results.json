@@ -1,0 +1,182 @@
+{
+  "base": "http://localhost:4173",
+  "date": "2026-12-05T15:27:22.816Z",
+  "browser": "158.0.8127.88",
+  "results": [
+    {
+      "id": "TC-01",
+      "ac": "AC-16",
+      "name": "Page loads without errors or third-party requests",
+      "ok": true,
+      "actual": "errors: 0, third-party hosts: 0"
+    },
+    {
+      "id": "TC-02",
+      "ac": "AC-01",
+      "name": "Default language is Russian",
+      "ok": true,
+      "actual": "lang=ru"
+    },
+    {
+      "id": "TC-03",
+      "ac": "AC-01",
+      "name": "Switching changes content and lang (EN, KK, RU)",
+      "ok": true,
+      "actual": "EN: lang=en, KK: lang=kk, RU: lang=ru"
+    },
+    {
+      "id": "TC-04",
+      "ac": "AC-02",
+      "name": "Title and description are localized",
+      "ok": true,
+      "actual": "3 distinct title/description pairs"
+    },
+    {
+      "id": "TC-05",
+      "ac": "AC-03",
+      "name": "Language persists after reload",
+      "ok": true,
+      "actual": "lang after reload=kk"
+    },
+    {
+      "id": "TC-06",
+      "ac": "AC-04",
+      "name": "Menu links lead to existing sections",
+      "ok": true,
+      "actual": "6/6 targets found"
+    },
+    {
+      "id": "TC-07",
+      "ac": "AC-04",
+      "name": "Menu click scrolls to the section",
+      "ok": true,
+      "actual": "section top=0px"
+    },
+    {
+      "id": "TC-08",
+      "ac": "AC-05",
+      "name": "Skip link and language switcher work from the keyboard",
+      "ok": true,
+      "actual": "first focus=skip-link, lang=en"
+    },
+    {
+      "id": "TC-09",
+      "ac": "AC-06",
+      "name": "Three project cards with a status, no false controls",
+      "ok": true,
+      "actual": "cards=3, statuses=3, false controls=0"
+    },
+    {
+      "id": "TC-10",
+      "ac": "AC-08",
+      "name": "Education shows university, major and previous school",
+      "ok": true,
+      "actual": "all three items present"
+    },
+    {
+      "id": "TC-11",
+      "ac": "AC-09",
+      "name": "Achievement and selected learning in all languages",
+      "ok": true,
+      "actual": "EN: found, RU: found, KK: found"
+    },
+    {
+      "id": "TC-12",
+      "ac": "AC-10",
+      "name": "External profile links open safely",
+      "ok": true,
+      "actual": "2 links checked"
+    },
+    {
+      "id": "TC-13",
+      "ac": "AC-11",
+      "name": "No forms, contacts data or cookies; only language stored",
+      "ok": true,
+      "actual": "fields=0, contacts=0, cookies=0, storage=[language]"
+    },
+    {
+      "id": "TC-14",
+      "ac": "AC-12",
+      "name": "No horizontal overflow at 320px (3 languages)",
+      "ok": true,
+      "actual": "RU: 320px, clipped 0; EN: 320px, clipped 0; KK: 320px, clipped 0"
+    },
+    {
+      "id": "TC-15",
+      "ac": "AC-12",
+      "name": "No horizontal overflow at 375px (3 languages)",
+      "ok": true,
+      "actual": "RU: 375px, clipped 0; EN: 375px, clipped 0; KK: 375px, clipped 0"
+    },
+    {
+      "id": "TC-16",
+      "ac": "AC-12",
+      "name": "No horizontal overflow at 768px (3 languages)",
+      "ok": true,
+      "actual": "RU: 768px, clipped 0; EN: 768px, clipped 0; KK: 768px, clipped 0"
+    },
+    {
+      "id": "TC-17",
+      "ac": "AC-12",
+      "name": "No horizontal overflow at 1280px (3 languages)",
+      "ok": true,
+      "actual": "RU: 1280px, clipped 0; EN: 1280px, clipped 0; KK: 1280px, clipped 0"
+    },
+    {
+      "id": "TC-18",
+      "ac": "AC-12",
+      "name": "No horizontal overflow at 1920px (3 languages)",
+      "ok": true,
+      "actual": "RU: 1920px, clipped 0; EN: 1920px, clipped 0; KK: 1920px, clipped 0"
+    },
+    {
+      "id": "TC-19",
+      "ac": "AC-13",
+      "name": "Mobile menu opens, closes and closes after selection",
+      "ok": true,
+      "actual": "visible: false, true, false, after selection false"
+    },
+    {
+      "id": "TC-20",
+      "ac": "AC-14",
+      "name": "axe-core WCAG 2.1 A/AA scan, desktop and mobile, 3 languages",
+      "ok": true,
+      "actual": "0 violations in 6 scans"
+    },
+    {
+      "id": "TC-21",
+      "ac": "AC-15",
+      "name": "Portrait loads and has localized alt text",
+      "ok": true,
+      "actual": "width=1060, distinct alt texts=3"
+    },
+    {
+      "id": "TC-22",
+      "ac": "AC-17",
+      "name": "Site works when browser storage is blocked",
+      "ok": true,
+      "actual": "lang=en"
+    },
+    {
+      "id": "TC-23",
+      "ac": "AC-17",
+      "name": "Message shown without JavaScript; 404 page available",
+      "ok": true,
+      "actual": "noscript=true, 404 page=true"
+    },
+    {
+      "id": "TC-24",
+      "ac": "AC-18",
+      "name": "No untranslated interface labels in KK and RU",
+      "ok": true,
+      "actual": "none found"
+    },
+    {
+      "id": "TC-25",
+      "ac": "AC-19",
+      "name": "Own favicon and preview image are served",
+      "ok": true,
+      "actual": "status 200/200/200, og:image=/og.png"
+    }
+  ]
+}
