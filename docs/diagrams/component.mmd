@@ -1,0 +1,12 @@
+flowchart LR
+  subgraph Browser["Visitor browser"]
+    H["index.html"] --> M["main.tsx"] --> APP["App.tsx (view)"]
+    APP --> ST["State: language, menuOpen"]
+    DICT["src/content: types, kk, ru, en"] --> APP
+    APP --> SI["SectionIntro"]
+    APP --> IC["lucide-react icons"]
+    CSS["index.css + local fonts"] --> APP
+    ST <--> LS["localStorage: language"]
+  end
+  HOST["Static hosting: dist/"] -->|HTML, JS, CSS, fonts, images| Browser
+  APP -.external links.-> EXT["GitHub, LinkedIn"]

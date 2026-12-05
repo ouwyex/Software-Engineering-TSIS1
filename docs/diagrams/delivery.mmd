@@ -1,0 +1,2 @@
+flowchart LR
+  A["Source code"] --> B["npm ci"] --> C["typecheck + lint"] --> D["vite build"] --> E["dist/"] --> F["vite preview :4173"] --> G["Playwright, axe, Lighthouse"] -.next step.-> H["Public hosting"]

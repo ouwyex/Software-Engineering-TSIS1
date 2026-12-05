@@ -1,0 +1,11 @@
+classDiagram
+  direction LR
+  class Copy { nav; hero; labels; sections; education; future; contact; footer }
+  class Project { number; title; description; tags[]; status }
+  class Learning { title; body; icon }
+  class Interest { title; body }
+  class Language { <<enumeration>> kk; ru; en }
+  Language "1" --> "1" Copy : selects
+  Copy "1" *-- "3" Project
+  Copy "1" *-- "3" Learning
+  Copy "1" *-- "3" Interest

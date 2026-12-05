@@ -1,0 +1,14 @@
+sequenceDiagram
+  actor U as Visitor
+  participant A as App (React)
+  participant D as Content dictionaries
+  participant DOM as document
+  participant S as localStorage
+  U->>A: Clicks EN
+  A->>A: setLanguage("en"), setMenuOpen(false)
+  A->>D: copy["en"]
+  D-->>A: English texts
+  A->>DOM: re-render sections
+  A->>DOM: set lang, title, description
+  A->>S: save "language"
+  DOM-->>U: Updated page

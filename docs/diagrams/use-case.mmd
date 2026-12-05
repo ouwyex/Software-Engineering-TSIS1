@@ -1,0 +1,14 @@
+flowchart LR
+  V(["Visitor"]); R(["Recruiter"]); A(["Site author"])
+  subgraph S["Portfolio site"]
+    U1(["Choose language KK / RU / EN"])
+    U2(["Go to a section"])
+    U3(["View education"])
+    U4(["View projects"])
+    U5(["Read interests and plans"])
+    U6(["Open GitHub / LinkedIn"])
+    U7(["Update content and rebuild"])
+  end
+  V --- U1 & U2 & U5
+  R --- U3 & U4 & U6
+  A --- U7
